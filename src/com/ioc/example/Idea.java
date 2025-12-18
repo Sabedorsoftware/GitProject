@@ -4,6 +4,13 @@ public class Idea implements I_Sim
 {
 
 	@Override
+	public void Disconnect()
+	{
+		System.out.println("Disconnect Via Idea Sim....Free for local ,Rs10 for international");
+		
+	}
+	
+	@Override
 	public void Calling() {
 		System.out.println("Calling Via Idea Sim....Free for local ,Rs20 for international");
 		
